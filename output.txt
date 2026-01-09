@@ -1,0 +1,83 @@
+This is a sample large text file created for a Node.js File Handling and Streaming assignment.
+The purpose of this file is to demonstrate how Node.js can efficiently read large files using streams instead of loading the entire file into memory at once.
+
+Node.js uses non-blocking I/O operations, which makes it highly suitable for handling large files.
+Streaming allows data to be processed in chunks, improving performance and reducing memory usage.
+
+This file contains repeated paragraphs to increase its size.
+Each paragraph explains basic concepts related to Node.js, file systems, and streaming.
+
+Node.js is built on the V8 JavaScript engine and is commonly used for building scalable network applications.
+The fs module in Node.js provides methods to interact with the file system, including reading, writing, copying, and watching files.
+
+Streams are one of the fundamental concepts in Node.js.
+They allow reading or writing data piece by piece rather than all at once.
+
+There are four types of streams in Node.js:
+
+Readable streams
+
+Writable streams
+
+Duplex streams
+
+Transform streams
+
+In this assignment, a readable stream is used to read this file.
+A writable stream is used to create a copy of this file.
+
+Using the pipe() method, data flows directly from the read stream to the write stream efficiently.
+This approach is widely used in real-world applications such as video streaming and file transfers.
+
+File metadata can be accessed using the fs.stat() method.
+It provides information such as file size, creation date, and last modified time.
+
+The fs.watch() method allows monitoring file changes in real time.
+Whenever this file is modified and saved, the Node.js application will detect the change.
+
+Safe file path handling is achieved using the path module.
+This ensures compatibility across different operating systems like Windows, Linux, and macOS.
+
+This text is intentionally repeated to make the file larger.
+
+This is a sample large text file created for a Node.js File Handling and Streaming assignment.
+The purpose of this file is to demonstrate how Node.js can efficiently read large files using streams instead of loading the entire file into memory at once.
+
+Node.js uses non-blocking I/O operations, which makes it highly suitable for handling large files.
+Streaming allows data to be processed in chunks, improving performance and reducing memory usage.
+
+This file contains repeated paragraphs to increase its size.
+Each paragraph explains basic concepts related to Node.js, file systems, and streaming.
+
+Node.js is built on the V8 JavaScript engine and is commonly used for building scalable network applications.
+The fs module in Node.js provides methods to interact with the file system, including reading, writing, copying, and watching files.
+
+Streams are one of the fundamental concepts in Node.js.
+They allow reading or writing data piece by piece rather than all at once.
+
+There are four types of streams in Node.js:
+
+Readable streams
+
+Writable streams
+
+Duplex streams
+
+Transform streams
+
+In this assignment, a readable stream is used to read this file.
+A writable stream is used to create a copy of this file.
+
+Using the pipe() method, data flows directly from the read stream to the write stream efficiently.
+This approach is widely used in real-world applications such as video streaming and file transfers.
+
+File metadata can be accessed using the fs.stat() method.
+It provides information such as file size, creation date, and last modified time.
+
+The fs.watch() method allows monitoring file changes in real time.
+Whenever this file is modified and saved, the Node.js application will detect the change.
+
+Safe file path handling is achieved using the path module.
+This ensures compatibility across different operating systems like Windows, Linux, and macOS.
+
+This text is intentionally repeated to make the file larger.
